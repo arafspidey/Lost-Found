@@ -5,7 +5,6 @@
 // until they have at least one village/mohalla.
 //
 // Rajshahi city names come from the Rajshahi City Corporation ward list.
-
 module.exports = {
   Rajshahi: {
     'Rajshahi City Corporation': [
