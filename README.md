@@ -5,7 +5,7 @@ verification question, and contact details are shared only after the finder appr
 
 ## Run it (Windows)
 
-Needs Node.js 22.13 or newer (you have v24).
+Needs Node.js 22.13 or newer (I used v24).
 
 1. Extract this folder, open it in VS Code, open a terminal (Command Prompt or PowerShell).
 2. Install the packages (once): `npm install`
@@ -68,7 +68,7 @@ and the `uploads` folder.
 
 ## Things to change before real use
 
-- Only Rajshahi City Corporation has villages/mohallas so far. Add more places in `locations.js` and restart.
+- Only Rajshahi City Corporation has villages/mohallas so far. Need to add more places in `locations.js` and restart.
   Empty districts/upazilas stay hidden from the dropdowns until they have at least one village/mohalla.
 - Sessions are kept in memory, so everyone is logged out when the server restarts.
 - NID is stored as plain text and not verified against any government system.
